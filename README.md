@@ -1,74 +1,30 @@
 # Inside the Clock — Quartz Alarm Clock Dismantling
 
-An interactive engineering exhibit documenting the physical dismantling and component study of an apple-shaped quartz alarm clock.
+An interactive educational exhibit documenting the physical dismantling and component study of an apple-shaped quartz alarm clock.
 
-## Project overview
+## Live site
 
-This project studies the electronic, electromagnetic and mechanical systems inside a quartz alarm clock. The clock's two main functions are explained separately:
-
-- **Timekeeping:** battery → PCB / timing circuit → quartz timing reference → electromagnetic clock movement → gear train → hands.
-- **Alarm:** alarm setting and control → buzzer winding → vibrating element → sound.
-
-## Website
-
-The project website is built with HTML, CSS and vanilla JavaScript. It includes:
-- Responsive layout for desktop and mobile.
-- Original complete-clock and opened-clock photographs.
-- Searchable and filterable component explorer with 17 documented components.
-- Separate timekeeping and alarm explanations.
-- Dismantling overview, learning outcomes and chart guidance.
-
-## Repository structure
-
-```text
-inside_the_clock/
-├── index.html
-├── assets/
-│   ├── clock-front.png
-│   ├── clock-opened.png
-│   └── buzzer-coil.jpg
-└── docs/
-    ├── PROJECT_REPORT.md
-    ├── CHART_GUIDE.md
-    └── PRESENTATION_OUTLINE.md
-```
-
-## Run locally
-
-Open `index.html` in a modern browser. No build step or external library is required.
-
-## Publish with GitHub Pages
-
-1. Open repository **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Select branch `main` and folder `/ (root)`.
-4. Save. GitHub Pages will publish the site at:
+This repository is configured for GitHub Pages. Enable Pages for the `main` branch at `/ (root)` to publish:
 
 `https://nishanth14git.github.io/inside_the_clock/`
 
-## Technical scope and verification
+## Contents
 
-The component list retains the 17 entries from the earlier project website. The opened assembly photograph visibly shows the gear train, movement winding, plastic support frame and battery compartment. The buzzer-coil close-up shows a copper winding inside the buzzer housing.
+- `index.html` — responsive interactive project website with a searchable, filterable component explorer and working-principle explanation.
+- `docs/PROJECT_REPORT.md` — project report and technical explanation.
+- `docs/CHART_GUIDE.md` — physical chart layout and suggested callouts.
+- `docs/PRESENTATION_OUTLINE.md` — six-slide presentation sequence and speaker notes.
 
-Please verify each component name against the physical chart and actual connections before presenting it as confirmed. In particular, confirm the identity of the alleged miniature incandescent bulb and any separately labelled quartz resonator. A photo alone does not prove a component's circuit function.
+## Project scope and accuracy
 
-The report does not claim measured clock accuracy, current consumption, an extracted circuit schematic, or successful tests that have not been recorded.
+This is a hands-on teardown and component-identification exhibit, not a claim that every item listed has been individually confirmed from photographs. Verify every label against the physical chart and actual parts before final submission. The timekeeping and alarm explanations describe a typical quartz alarm clock architecture; exact component placement and wiring must be confirmed on this model.
 
-## Project outcomes
+The original clock and teardown photographs are available in the saved project materials, but the image files have not yet been committed as website assets. The image positions in `index.html` are marked as placeholders until those files are added under `assets/`.
 
-The teardown connects practical product study with:
-- Electronic power and PCB interconnections
-- Quartz timing references
-- Electromagnetism and pulse-driven movement
-- Gear reduction and mechanical motion transmission
-- Conversion of electrical energy into audible output
-- Technical documentation and presentation
+## Run locally
 
-## Author
+Open `index.html` in a modern browser. The page uses plain HTML, CSS and JavaScript; it has no build step or external library dependency.
 
-**Nishanth B.**  
-B.Tech — Robotics and Artificial Intelligence
+## GitHub Pages
 
----
-
-*Educational engineering exhibit. Not a service or repair manual.*
+Repository Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/ (root)` → Save.
