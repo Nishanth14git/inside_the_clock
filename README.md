@@ -1,30 +1,33 @@
-# Inside the Clock — Quartz Alarm Clock Dismantling
+# Inside the Clock — Dismantled Quartz Alarm Clock
 
-An interactive educational exhibit documenting the physical dismantling and component study of an apple-shaped quartz alarm clock.
+An educational engineering exhibit documenting the dismantling and component study of an apple-shaped quartz alarm clock.
 
-## Live site
+## Live project
+- Project website: https://radiant-marshmallow-969671.netlify.app/
+- GitHub repository: https://github.com/Nishanth14git/inside_the_clock
 
-This repository is configured for GitHub Pages. Enable Pages for the `main` branch at `/ (root)` to publish:
+## What is included
+- `index.html` — responsive project website with a searchable, filterable component explorer and working-principle sections.
+- `assets/component-chart.jpg` — uploaded physical chart, preserved as the primary reference for the component groups.
+- `docs/COMPONENT_INVENTORY.md` — chart transcription.
+- `docs/PROJECT_REPORT.md` — project report.
+- `docs/CHART_GUIDE.md` — physical chart layout, labels and verification guidance.
+- `docs/PRESENTATION_OUTLINE.md` — six-slide presentation outline and speaker notes.
 
-`https://nishanth14git.github.io/inside_the_clock/`
-
-## Contents
-
-- `index.html` — responsive interactive project website with a searchable, filterable component explorer and working-principle explanation.
-- `docs/PROJECT_REPORT.md` — project report and technical explanation.
-- `docs/CHART_GUIDE.md` — physical chart layout and suggested callouts.
-- `docs/PRESENTATION_OUTLINE.md` — six-slide presentation sequence and speaker notes.
-
-## Project scope and accuracy
-
-This is a hands-on teardown and component-identification exhibit, not a claim that every item listed has been individually confirmed from photographs. Verify every label against the physical chart and actual parts before final submission. The timekeeping and alarm explanations describe a typical quartz alarm clock architecture; exact component placement and wiring must be confirmed on this model.
-
-The original clock and teardown photographs are available in the saved project materials, but the image files have not yet been committed as website assets. The image positions in `index.html` are marked as placeholders until those files are added under `assets/`.
+## Component organisation
+The uploaded chart has six groups:
+A. Electronic components  
+B. Alarm (buzzer) assembly  
+C. Indicating / auxiliary component  
+D. Electromechanical components  
+E. Mechanical components  
+F. Power and structural parts
 
 ## Run locally
+Open `index.html` in a modern browser. The project uses plain HTML, CSS and JavaScript and has no build step or external library dependency.
 
-Open `index.html` in a modern browser. The page uses plain HTML, CSS and JavaScript; it has no build step or external library dependency.
+## Publication
+The supplied project website is hosted on Netlify. The repository can also be published through GitHub Pages by enabling Pages for the `main` branch at `/(root)`.
 
-## GitHub Pages
-
-Repository Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/ (root)` → Save.
+## Accuracy note
+The chart records physically labelled items. General descriptions of quartz timekeeping and electromagnetic buzzing explain typical system operation; they are not claimed to be a fully reverse-engineered circuit of this specific clock. Verify uncertain handwritten labels and component types against the actual parts before formal submission.

@@ -1,68 +1,66 @@
 # Physical Chart — Layout and Labelling Guide
 
-## Main title
+## Submitted chart reference
+The six groups below follow the actual uploaded board titled **DISMANTLED ALARM CLOCK**. The reference photograph is stored at `assets/component-chart.jpg`.
 
-**INSIDE THE CLOCK: DISMANTLING AND WORKING OF AN APPLE-SHAPED QUARTZ ALARM CLOCK**
+![Uploaded dismantled alarm clock component chart](../assets/component-chart.jpg)
 
-Subtitle: *A study of electronic timing, electromagnetic actuation and mechanical motion transmission*
+## A. Electronic components
+- Printed circuit board (PCB)
+- Ceramic capacitor
+- Quartz crystal (resonator)
+- Push-button switch
 
-## Recommended chart layout
+## B. Alarm (buzzer) assembly
+- Electromagnetic buzzer (complete)
+- Buzzer housing / casing
+- Copper coil (winding)
+- Vibrating diaphragm
 
-### A. Exterior and teardown overview
+## C. Indicating / auxiliary component
+- Miniature bulb (indicator / light)
 
-Place the complete clock photograph beside the opened clock photograph. Add numbered callouts for visible parts only:
+## D. Electromechanical components
+- Electromagnetic coil
+- Rotor
+- Gear with shafts
+- Gear wheel
+- Gear with ratchet mechanism
+- Gear wheel
+- Small gear
 
-- Outer apple-shaped casing
-- Clock dial and hands
-- Battery compartment
-- Internal gear assembly
-- Copper-wound clock movement
-- Buzzer assembly
+## E. Mechanical components
+- Gear train
+- Gear support frame
+- Clock hands
 
-### B. Timekeeping system
+## F. Power and structural parts
+- Battery terminals
+- Connecting wires
+- Clock casing (inner)
+- Outer casing
+- Quartz movement unit
+- Battery cover
+- Plastic spacers
+- Plastic gear shafts
+- Adjustment knobs
 
-Use a horizontal flow diagram:
+## Recommended explanatory pathways
 
-**Battery → PCB / timing circuit → quartz timing reference → clock drive coil + rotor → gear train → clock hands**
+**Timekeeping (typical quartz movement):**
 
-### C. Alarm system
+Battery → PCB / timing circuit → quartz timing reference → electromagnetic clock movement → rotor → gear train → clock hands
 
-Use a separate flow diagram:
+**Alarm (typical electromagnetic buzzer):**
 
-**Alarm setting → alarm control / switch → buzzer winding → vibrating element / diaphragm → sound**
+Alarm setting / control → buzzer coil → vibrating element / diaphragm → sound
 
-### D. Component identification table
+These are conceptual pathways, not a verified wiring diagram for the photographed clock. Confirm the actual wiring before presenting it as an exact circuit.
 
-| No. | Component | Function | System |
-|---:|---|---|---|
-| 1 | PCB | Electronic control and interconnection | Electronic |
-| 2 | Quartz crystal | Stable timing reference (verify the physical part) | Timekeeping |
-| 3 | Capacitor | Filtering / decoupling depending on placement | Electronic |
-| 4 | Push-button | User input / setting | Control |
-| 5 | Clock movement coil | Produces magnetic field from drive pulses | Timekeeping |
-| 6 | Rotor | Advances in small steps | Timekeeping |
-| 7 | Gear train | Transfers and reduces motion | Mechanical |
-| 8 | Battery contacts | Feed supply power to circuit | Power |
-| 9 | Buzzer coil | Produces magnetic field | Alarm |
-| 10 | Diaphragm / moving element | Vibrates to produce sound | Alarm |
-
-Add any other parts from the verified teardown. Do not label a component solely by appearance when its identity or function is uncertain.
-
-## Visual design
-
-- Use a light background, dark navy headings and one accent colour.
-- Keep timekeeping and alarm pathways visually distinct.
-- Use consistent numbers between chart, photographs and website.
-- Keep labels short and attach a one-line function statement to each part.
-- Use clear, high-resolution photographs with good lighting.
-- Leave enough space around callout labels to keep the chart readable at viewing distance.
-
-## Chart quality checklist
-
-- [ ] Every label maps to a real visible component.
-- [ ] Component numbers match the website.
-- [ ] Timekeeping and alarm systems are shown as separate pathways.
-- [ ] Photographs are sharp and unobstructed.
-- [ ] Arrows do not cross labels or cover key features.
-- [ ] Uncertain components are verified before final printing.
-- [ ] Image sources/credits are added for any non-original material.
+## Chart quality / submission checklist
+- [ ] Every label corresponds to a part actually present on the board.
+- [ ] Preserve the six section letters (A–F) across the chart and website.
+- [ ] Match labels to the photographed parts, especially the multiple distinct gears.
+- [ ] Include the chart photograph in the project report and website.
+- [ ] Distinguish what was physically observed from what is an explanation of typical operation.
+- [ ] Verify the miniature bulb type and the precise buzzer-housing terminology before making more specific claims.

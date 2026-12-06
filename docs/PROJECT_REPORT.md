@@ -1,94 +1,98 @@
-# Project Report: Inside the Clock
+# Project Report: Dismantled Alarm Clock — Inside the Clock
 
 ## 1. Introduction
-
-This project documents the physical opening and study of an apple-shaped quartz alarm clock. It connects the visible product with the electronic, electromagnetic and mechanical systems inside it.
+This project documents the physical dismantling and component study of an apple-shaped quartz alarm clock. The submitted chart groups the parts into six sections: electronic components, alarm (buzzer) assembly, indicating / auxiliary component, electromechanical components, mechanical components, and power and structural parts.
 
 ## 2. Objectives
+- Examine the outer casing and the internal clock assembly.
+- Identify and classify components using the physical chart.
+- Understand the general timekeeping and alarm operating principles.
+- Relate electronic control, electromagnetic actuation and mechanical motion.
+- Present the teardown through a labelled chart, website and oral presentation.
 
-- Examine the clock's exterior and internal construction.
-- Identify the electronic, mechanical and electromechanical parts.
-- Explain the timekeeping and alarm functions as separate pathways.
-- Relate electrical energy to visible hand movement and audible alarm output.
-- Present the observations through a physical chart and an interactive website.
+## 3. Component inventory from the submitted chart
 
-## 3. System overview
+### A. Electronic components
+1. Printed circuit board (PCB)
+2. Ceramic capacitor
+3. Quartz crystal (resonator)
+4. Push-button switch
 
-### 3.1 Timekeeping subsystem
+### B. Alarm (buzzer) assembly
+1. Electromagnetic buzzer (complete)
+2. Buzzer housing / casing
+3. Copper coil (winding)
+4. Vibrating diaphragm
 
-1. **Battery and contacts:** supply DC power to the clock circuit.
-2. **Printed circuit board (PCB):** carries the electronic circuit and interconnections.
-3. **Quartz timing reference:** in a quartz design, a quartz resonator provides a stable oscillation frequency to the timing circuit.
-4. **Clock drive coil and rotor:** the circuit supplies pulses to an electromagnetic movement. The resulting magnetic interaction advances the rotor in small steps.
-5. **Gear train:** transfers and reduces the rotor's motion to the required rates.
-6. **Hands:** the gear outputs rotate the hour, minute and, where fitted, second hands to display time.
+### C. Indicating / auxiliary component
+1. Miniature bulb (indicator / light)
 
-### 3.2 Alarm subsystem
+### D. Electromechanical components
+1. Electromagnetic coil
+2. Rotor
+3. Gear with shafts
+4. Gear wheel
+5. Gear with ratchet mechanism
+6. Gear wheel
+7. Small gear
 
-1. **Alarm setting mechanism:** lets the user set the desired alarm time.
-2. **Alarm control and switch:** enable the alarm and determine when it should sound.
-3. **Buzzer winding:** current through the coil creates a magnetic field.
-4. **Vibrating element / diaphragm:** electromagnetic force moves the sound-producing element.
-5. **Sound output:** vibration creates pressure variations in air that are heard as the alarm.
+### E. Mechanical components
+1. Gear train
+2. Gear support frame
+3. Clock hands
 
-The photographed buzzer unit shows a copper winding inside a black housing. Its precise buzzer construction and moving element should be confirmed against the opened physical unit.
+### F. Power and structural parts
+1. Battery terminals
+2. Connecting wires
+3. Clock casing (inner)
+4. Outer casing
+5. Quartz movement unit
+6. Battery cover
+7. Plastic spacers
+8. Plastic gear shafts
+9. Adjustment knobs
 
-## 4. Components documented
+The chart has a corresponding photographic reference at `assets/component-chart.jpg`. The labels above preserve the chart's organisation. Some handwritten wording may require checking against the physical parts before a final print.
 
-The component explorer retains the following 17 items from the previous project website:
+## 4. General working principle
 
-1. Printed Circuit Board (PCB)
-2. Quartz Crystal
-3. Ceramic Capacitor
-4. Push-Button Switch
-5. Electromagnetic Buzzer
-6. Buzzer Coil
-7. Buzzer Diaphragm
-8. Electromagnetic Clock Coil
-9. Rotor
-10. Gear Train
-11. Gear Support Frame
-12. Battery Terminals
-13. Clock Hands
-14. Connecting Wires
-15. Miniature Incandescent Bulb — confirm exact type and presence
-16. Plastic Casing
-17. Clock Adjustment Mechanism
+### 4.1 Timekeeping system
+A typical quartz clock uses a quartz resonator as a stable timing reference. Its electronic circuit, located on the PCB, processes the oscillation and generates drive pulses for the clock movement. The electromagnetic coil interacts with the rotor to produce small incremental rotations. The gear train then transfers and reduces the movement to turn the clock hands at the required rates.
 
-**Verification note:** The physical chart should be the final authority for which parts were removed and individually identified. In particular, confirm whether the apparent lamp is an incandescent bulb and whether a separate quartz resonator is identifiable on the PCB before using those labels in a formal submission.
+Conceptual flow: **Battery → PCB / timing circuit → quartz timing reference → electromagnetic coil and rotor → gear train → clock hands**.
 
-## 5. Dismantling and observation
+### 4.2 Alarm system
+A typical electromagnetic alarm buzzer uses current through a coil to create a magnetic field. This field moves a vibrating element or diaphragm, producing sound. The alarm control determines when the buzzer is activated.
 
-The project records the complete clock and an opened assembly photograph. The opened photograph shows the gear train, a copper-wound movement, plastic support structure and battery compartment. A separate close-up shows a copper winding within the buzzer housing.
+Conceptual flow: **Alarm setting / control → buzzer winding → vibrating element / diaphragm → sound**.
 
-For the final physical chart, add one photo per removed component or numbered callouts on a clear overhead photograph. Each callout should state the component name, its function and whether it belongs to timekeeping, alarm, power or mechanical support.
+These flows explain a typical quartz alarm-clock architecture. They are not a measured circuit schematic or a confirmation of every connection in this particular clock.
+
+## 5. Dismantling observations
+The submitted chart records the separated outer and inner casing, quartz movement unit, battery cover, terminals, connecting wires, adjustment knobs, plastic spacers, plastic gear shafts, gear train, support frame, clock hands, PCB, capacitor, quartz resonator, push-button, buzzer and its parts, miniature bulb, electromagnetic coil and rotor.
+
+The chart image is included in the repository and website as the primary visual record of the component arrangement.
 
 ## 6. Engineering concepts demonstrated
-
-- DC power supply and battery contacts
-- PCB interconnections and electronic control
-- Quartz resonance as a stable timing reference
+- Electronic circuit board and passive components
+- Quartz resonance as a timing reference
 - Electromagnetism and pulse-driven movement
-- Gear reduction and motion transmission
-- Conversion of electrical energy into mechanical motion
-- Conversion of electrical energy into audible output
-- Product teardown, component identification and technical communication
+- Rotor motion and gear transmission
+- Mechanical support, shafts and spacers
+- Electromagnetic conversion of electrical energy into sound
+- Component classification and technical documentation
 
-## 7. Limitations
-
-- Photographs do not reveal every electrical connection or circuit trace.
-- Some component names require confirmation from markings, wiring or the physical chart.
-- A generic quartz movement explanation is not a circuit-level reverse engineering of this exact clock.
-- No timing accuracy, current consumption, frequency measurement or complete circuit schematic is claimed unless separately measured and documented.
+## 7. Scope and limitations
+- The photograph shows component identity and grouping, but not all electrical connections.
+- The timekeeping and alarm pathways are general explanations of typical quartz-clock operation.
+- No circuit schematic, signal measurement, timing accuracy, current consumption or component test result is claimed unless separately measured.
+- The miniature bulb's exact technology and the handwritten buzzer-housing label should be verified against the physical parts.
 
 ## 8. Future improvements
-
-- Add a numbered overhead photograph of all removed parts.
-- Add a verified wiring/block diagram from the actual clock.
-- Record the quartz resonator marking and identify the timing IC, if legible.
-- Record battery voltage and current during normal operation and alarm operation using suitable instruments.
-- Add a short animation showing the timekeeping and alarm pathways.
+- Add close-up photographs of each chart group.
+- Record legible markings on the PCB, quartz resonator and other components.
+- Trace and draw the actual electrical connections if a circuit-level analysis is required.
+- Add a short animation of the timekeeping and alarm pathways.
 
 ## 9. Conclusion
-
-The teardown makes the internal engineering of a quartz alarm clock easier to understand. A small consumer device combines electronic timing, an electromagnetic actuator, a gear train and a sound-producing mechanism. Matching the physical parts to their functions connects classroom concepts with a real product.
+The dismantling study reveals how an everyday quartz alarm clock combines electronic timing, electromagnetic movement, mechanical gear transmission and an alarm sound mechanism. Classifying the removed parts using the physical chart provides a clear connection between the real components and the engineering concepts behind the clock.
